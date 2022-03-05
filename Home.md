@@ -1,1 +1,2 @@
-#  GitGudDevs (FitPal)
+#  GitGudDevs 
+Aplicación movil FitPal
