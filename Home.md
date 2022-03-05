@@ -1,4 +1,4 @@
-#  GitGudDevs FitPal`
+#  GitGudDevs (FitPal)
 
 ## Integrantes del grupo:
 
