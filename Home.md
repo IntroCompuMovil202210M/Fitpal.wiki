@@ -1,4 +1,4 @@
-# `Null Pointer Exception (NPE)`
+#  GitGudDevs FitPal`
 
 ## Integrantes del grupo:
 
