@@ -1,2 +1,2 @@
-## Soy Steban Vanegas Camacho tengo 22 años, estudiante de noveno semestre de ingeniería de sistemas de la Universidad Javeriana. Nací en Bogotá el 7 de agosto de 1999. Me gustan los videojuegos, salir con amigos y practicar deportes como el volleyball y el badminton. Tengo experiencia programando en en C++ y Python
+ Soy Steban Vanegas Camacho tengo 22 años, estudiante de noveno semestre de ingeniería de sistemas de la Universidad Javeriana. Nací en Bogotá el 7 de agosto de 1999. Me gustan los videojuegos, salir con amigos y practicar deportes como el volleyball y el badminton. Tengo experiencia programando en en C++ y Python
 ![WhatsApp Image 2022-03-08 at 9 06 18 PM](https://user-images.githubusercontent.com/87554378/157358602-5a5a2c8d-ec7f-486e-b5f5-df641906506d.jpeg)
