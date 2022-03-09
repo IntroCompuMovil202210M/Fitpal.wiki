@@ -1,7 +1,7 @@
 # Edwin Fabian Vesga Escobar
 ## ¿Quién soy?
 Mi nombre es Edwin. Soy estudiantes de Ingeniería de sistemas de noveno semestre en la Pontificia Universidad Javeriana.
-En este proyecto tendré el rol de _Líder de proyecto, Scrum master y diseñador UI/UX._ Tengo conocimiento en proyectos de este tipo, como
+En este proyecto tendré el rol de Desarrollador y diseñador UI/UX._ Tengo conocimiento en proyectos de este tipo, como
 el que realizaremos a nombre de FitPal, además que me ha capacitado para el diseño de una interfaz y experiencia de
 usuario amigable y moderna.
 
