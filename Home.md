@@ -1,6 +1,7 @@
 #  GitGudDevs 
 # Aplicación móvil FitPal
 # Diagramas
-https://raw.githubusercontent.com/IntroCompuMovil202210M/Fitpal/main/Dise%C3%B1o%20y%20Analisis/Primera%20entrega/Diagrama%20de%20clases.jpeg
+![](https://raw.githubusercontent.com/IntroCompuMovil202210M/Fitpal/main/Dise%C3%B1o%20y%20Analisis/Primera%20entrega/Diagrama%20de%20clases.jpeg)
+
 ![](https://raw.githubusercontent.com/IntroCompuMovil202210M/Fitpal/main/Dise%C3%B1o%20y%20Analisis/Primera%20entrega/Mapa%20de%20historias%20de%20usuario.jpg)
 
