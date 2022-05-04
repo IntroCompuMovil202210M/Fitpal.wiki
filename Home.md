@@ -7,5 +7,5 @@ Diagrama de Clases
 ![](https://raw.githubusercontent.com/IntroCompuMovil202210M/Fitpal/main/Dise%C3%B1o%20y%20Analisis/Primera%20entrega/Diagrama%20de%20clases.jpeg)
 
 Historias de Usuario
-![](https://raw.githubusercontent.com/IntroCompuMovil202210M/Fitpal/main/Dise%C3%B1o%20y%20Analisis/Primera%20entrega/Mapa%20de%20historias%20de%20usuario.jpg)
+![](https://github.com/IntroCompuMovil202210M/Fitpal/blob/main/Dise%C3%B1o%20y%20Analisis/Segunda%20entrega/Copy%20of%20Mapa%20de%20historias%20de%20usuario.jpg?raw=true)
 
